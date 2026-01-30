@@ -1,0 +1,6 @@
+[submodule "aprilslamcpp"]
+	path = aprilslamcpp
+	url = https://github.com/shuoyuanxu/aprilslamcpp.git
+[submodule "direct_lidar_odometry"]
+	path = direct_lidar_odometry
+	url = https://github.com/shuoyuanxu/direct_lidar_odometry
